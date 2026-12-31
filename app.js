@@ -440,7 +440,7 @@ async function createWorker() {
 
   try {
     const { data, error } = await supabase.functions.invoke(
-      "create-employee",
+      "rapid-processor",
       { body: { full_name, email } }
     );
 
